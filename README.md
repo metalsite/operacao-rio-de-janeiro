@@ -31,9 +31,11 @@ Abra o jogo publicado no GitHub Pages ou sirva esta pasta com qualquer servidor 
 
 Na tela inicial dá para escolher **BAIXA** (leve e fluida) ou **NORMAL** (gráficos melhores, sem exigir placa de vídeo dedicada) e ajustar a sensibilidade do mouse. O clima muda durante a partida (sol, neblina, chuva com poças e trovões) junto com o ciclo de dia/noite. Texturas e áudio são procedurais/sintetizados, sem arquivos comerciais; a música de introdução é original e começa no primeiro toque/clique.
 
-## Modo temporário
+## Modo voo e frases
 
-Temporariamente o jogo permite matar qualquer personagem além dos vilões, fôlego e munição infinitos e voar (**V** alterna o voo; **Espaço** sobe, **Ctrl/C** desce). Esses itens estão marcados como temporários no HUD.
+O voo é uma recompensa: libera somente depois de derrubar 25 inimigos (**V** alterna o voo; **Espaço** sobe, **Ctrl/C** desce), com contador no HUD. Frases conhecidas de Jair Bolsonaro aparecem aleatoriamente em texto durante o jogo.
+
+Textura de pedra do Cristo Redentor recortada de foto de Nico Kaiser (Wikimedia Commons, CC BY 2.0).
 
 ## Publicação
 
