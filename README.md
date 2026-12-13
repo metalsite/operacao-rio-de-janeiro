@@ -26,6 +26,10 @@ Abra o jogo publicado no GitHub Pages ou sirva esta pasta com qualquer servidor 
 - HUD com vida, fôlego, munição, pertences, minimapa, bússola, objetivo, pontuação e estatísticas
 - Áudio sintetizado via Web Audio API (sem músicas comerciais): ambiente urbano, praia, trânsito, armas, explosões e caixas de som
 
+## Qualidade gráfica
+
+Na tela inicial dá para escolher **BAIXA / MÉDIA / ALTA / ULTRA** e ajustar a sensibilidade do mouse. Os níveis altos ativam sombras dinâmicas, SSAO, FXAA e bloom; todos usam LOD, instanciamento e resolução adaptativa. O clima muda durante a partida (sol, neblina, chuva com poças e trovões) junto com o ciclo de dia/noite. Texturas e áudio são procedurais/sintetizados, sem arquivos comerciais.
+
 ## Publicação
 
 Publicado via GitHub Pages a partir da branch `main` (pasta raiz). A geografia é inspirada e comprimida para jogabilidade — não é um mapa real do Google Maps/OpenStreetMap.
