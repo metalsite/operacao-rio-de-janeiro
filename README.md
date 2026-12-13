@@ -14,7 +14,7 @@ Abra o jogo publicado no GitHub Pages ou sirva esta pasta com qualquer servidor 
 - **Shift** — correr; **Espaço** — pular; **C / Ctrl** — agachar
 - **Botão esquerdo** — atacar/atirar; **R** — recarregar
 - **1–8 ou roda do mouse** — trocar de arma (faca, bastão, taco, pistola, revólver, espingarda, submetralhadora)
-- **F** — lançar livreto azul explosivo
+- **F** — lançar a Carteira de Trabalho e Previdência Social (CTPS) explosiva, como uma granada: lançada para longe, não afeta o jogador
 - **E** — interagir/recuperar pertence; **M** — mapa; **P / Esc** — pausa
 - **Celular:** joystick virtual, arrastar para olhar e botões de fogo, livreto, pulo e interação
 
@@ -23,7 +23,8 @@ Abra o jogo publicado no GitHub Pages ou sirva esta pasta com qualquer servidor 
 - Inimigos em cinco alturas (1,30 m a 1,85 m), corpos e roupas variados, camisas de times cariocas; cerca de 10% carregam caixa de som oval com batida de funk original sintetizada e áudio posicional
 - IA com patrulha, perseguição, cerco, ataque coordenado, fuga e reforços, em grupos de 1 a 15
 - 10 missões, do calçadão de Copacabana ao arrastão final no Centro, com 3 dificuldades
-- HUD com vida, fôlego, munição, pertences, minimapa, bússola, objetivo, pontuação e estatísticas
+- HUD com vida, fôlego, munição, pertences, radar (inimigos em vermelho, policiais em azul, ladrão piscando, objetivo e distância), bússola, objetivo, pontuação e estatísticas
+- Policiais ocasionais patrulham a cidade e ajudam contra ladrões; pertences roubados caem no chão onde o ladrão cai e retornam ao passar por cima
 - Áudio sintetizado via Web Audio API (sem músicas comerciais): ambiente urbano, praia, trânsito, armas, explosões e caixas de som
 
 ## Qualidade gráfica
