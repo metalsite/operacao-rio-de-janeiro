@@ -1,4 +1,4 @@
-# Operação Rio de Janeiro
+# HELL DE JANEIRO - SIMULATOR
 
 FPS de ação e sobrevivência urbana jogável no navegador, ambientado numa versão estilizada e comprimida do Rio de Janeiro: Leblon, Ipanema, Copacabana, Botafogo, Flamengo/Aterro, Glória, Catete, Urca, Laranjeiras, Tijuca, Centro e Lapa, com Cristo Redentor, Pão de Açúcar com bondinho, Arcos da Lapa, Escadaria Selarón, Maracanã, Lagoa, túnel, trânsito, pedestres e ciclo de dia/noite.
 
@@ -29,7 +29,11 @@ Abra o jogo publicado no GitHub Pages ou sirva esta pasta com qualquer servidor 
 
 ## Qualidade gráfica
 
-Na tela inicial dá para escolher **BAIXA / MÉDIA / ALTA / ULTRA** e ajustar a sensibilidade do mouse. Os níveis altos ativam sombras dinâmicas, SSAO, FXAA e bloom; todos usam LOD, instanciamento e resolução adaptativa. O clima muda durante a partida (sol, neblina, chuva com poças e trovões) junto com o ciclo de dia/noite. Texturas e áudio são procedurais/sintetizados, sem arquivos comerciais.
+Na tela inicial dá para escolher **BAIXA** (leve e fluida) ou **NORMAL** (gráficos melhores, sem exigir placa de vídeo dedicada) e ajustar a sensibilidade do mouse. O clima muda durante a partida (sol, neblina, chuva com poças e trovões) junto com o ciclo de dia/noite. Texturas e áudio são procedurais/sintetizados, sem arquivos comerciais; a música de introdução é original e começa no primeiro toque/clique.
+
+## Modo temporário
+
+Temporariamente o jogo permite matar qualquer personagem além dos vilões, fôlego e munição infinitos e voar (**V** alterna o voo; **Espaço** sobe, **Ctrl/C** desce). Esses itens estão marcados como temporários no HUD.
 
 ## Publicação
 
