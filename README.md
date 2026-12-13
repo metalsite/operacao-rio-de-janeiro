@@ -1,0 +1,31 @@
+# Operação Rio de Janeiro
+
+FPS de ação e sobrevivência urbana jogável no navegador, ambientado numa versão estilizada e comprimida do Rio de Janeiro: Leblon, Ipanema, Copacabana, Botafogo, Flamengo/Aterro, Glória, Catete, Urca, Laranjeiras, Tijuca, Centro e Lapa, com Cristo Redentor, Pão de Açúcar com bondinho, Arcos da Lapa, Escadaria Selarón, Maracanã, Lagoa, túnel, trânsito, pedestres e ciclo de dia/noite.
+
+A missão central é proteger seus pertences — celular, carteira, mochila e dinheiro — de uma facção fictícia. Se um item for roubado, persiga o ladrão e recupere-o antes que ele escape.
+
+## Como jogar
+
+Abra o jogo publicado no GitHub Pages ou sirva esta pasta com qualquer servidor estático e abra `index.html`. Não há instalação nem build: é um único arquivo HTML autocontido (Three.js incorporado).
+
+## Controles
+
+- **WASD** — movimentação; **mouse** — câmera (clique para capturar)
+- **Shift** — correr; **Espaço** — pular; **C / Ctrl** — agachar
+- **Botão esquerdo** — atacar/atirar; **R** — recarregar
+- **1–8 ou roda do mouse** — trocar de arma (faca, bastão, taco, pistola, revólver, espingarda, submetralhadora)
+- **F** — lançar livreto azul explosivo
+- **E** — interagir/recuperar pertence; **M** — mapa; **P / Esc** — pausa
+- **Celular:** joystick virtual, arrastar para olhar e botões de fogo, livreto, pulo e interação
+
+## Sistemas
+
+- Inimigos em cinco alturas (1,30 m a 1,85 m), corpos e roupas variados, camisas de times cariocas; cerca de 10% carregam caixa de som oval com batida de funk original sintetizada e áudio posicional
+- IA com patrulha, perseguição, cerco, ataque coordenado, fuga e reforços, em grupos de 1 a 15
+- 10 missões, do calçadão de Copacabana ao arrastão final no Centro, com 3 dificuldades
+- HUD com vida, fôlego, munição, pertences, minimapa, bússola, objetivo, pontuação e estatísticas
+- Áudio sintetizado via Web Audio API (sem músicas comerciais): ambiente urbano, praia, trânsito, armas, explosões e caixas de som
+
+## Publicação
+
+Publicado via GitHub Pages a partir da branch `main` (pasta raiz). A geografia é inspirada e comprimida para jogabilidade — não é um mapa real do Google Maps/OpenStreetMap.
